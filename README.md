@@ -1,4 +1,3 @@
-# BoulderSense
 
 DS340 Final Project, Fall 2026  
 Zihan Yan and Yiren Wang
